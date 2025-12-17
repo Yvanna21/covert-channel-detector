@@ -25,10 +25,6 @@ Conformité :
 - Rowland, "Covert Channels in TCP/IP" (1997)
 - Cahier des charges R4 : détection rebond TCP/ISN
 
-Outils associés :
-- tshark -r file.pcap -Y "tcp.flags.syn==1 and tcp.flags.ack==0"
-- Zeek/Bro conn.log (analyse de connexions)
-- Outils de génération : covert_tcp, hping3
 */
 
 package com.covertdetector.detector.rules;

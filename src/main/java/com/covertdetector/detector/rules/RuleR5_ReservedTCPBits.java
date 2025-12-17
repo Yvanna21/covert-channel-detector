@@ -23,10 +23,7 @@ Conformité :
 - Standards IETF - URG pointer sémantique
 - Cahier des charges R5 : détection bits TCP réservés + URG
 
-Outils associés :
-- tshark -r file.pcap -Y "tcp.flags.reserved != 0"
-- Wireshark filtre : tcp.flags.reserved
-- Scapy : TCP(reserved=1, urgptr=100) / send(IP()/TCP())
+
 */
 
 package com.covertdetector.detector.rules;

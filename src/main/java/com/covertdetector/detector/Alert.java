@@ -5,7 +5,7 @@ CLASSE ALERT - REPRÉSENTATION STRUCTURÉE D'UNE ALERTE
 
 Objectif :
 Représenter de manière structurée une alerte de détection
-avec toutes les métadonnées nécessaires pour un affichage élégant.
+avec toutes les métadonnées nécessaires.
 
 Caractéristiques :
 - Stockage des informations complètes (règle, message, paquet, etc.)

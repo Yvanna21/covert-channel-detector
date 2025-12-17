@@ -5,7 +5,7 @@ RÈGLE R2 – DÉTECTION DU BIT RÉSERVÉ IP (EVIL BIT)
 
 Objectif :
 Détecter l'utilisation illicite du bit réservé dans l'en-tête IPv4,
-également appelé "Evil Bit" (RFC 3514 - humoristique mais technique).
+également appelé "Evil Bit" 
 
 Principe technique :
 - Le bit réservé (position 0 du champ Flags IPv4) doit toujours être à 0
@@ -19,13 +19,9 @@ Méthode :
 
 Conformité :
 - RFC 791 (IPv4) - bits réservés doivent être à zéro
-- RFC 3514 (The "Evil Bit") - proposition humoristique de sécurité
 - Cahier des charges R2 : détection bits réservés IP
 
-Outils associés :
-- Wireshark filtre : ip.flags.rb == 1
-- tshark -r file.pcap -Y "ip.flags.reserved == 1"
-- Scapy (génération de tests) : IP(flags='Reserved')
+
 */
 
 package com.covertdetector.detector.rules;

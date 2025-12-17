@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "analysis_tool": "CovertChannelDetector v1.2",
+    "pcap_file": "test_pcaps/urg_legal_real.pcap",
+    "analysis_date": "2025-12-15T06:23:09.195614995",
+    "total_packets": 272,
+    "total_alerts": 2,
+    "risk_level": 3,
+    "rule_breakdown": {
+      "R1": 0,
+      "R2": 0,
+      "R4": 0,
+      "R5": 2
+    }
+  },
+  "alerts": [
+    {
+      "id": 1,
+      "rule": "R5",
+      "severity": "ÉLEVÉE",
+      "packet_number": 1,
+      "flow": "192.168.0.2:1254 → 192.168.0.1:23",
+      "message": "Bits réservés TCP non nuls: 2 (0x02)",
+      "timestamp": "2025-12-15T06:23:08.995215430"
+    },
+    {
+      "id": 2,
+      "rule": "R5",
+      "severity": "ÉLEVÉE",
+      "packet_number": 2,
+      "flow": "192.168.0.1:23 → 192.168.0.2:1254",
+      "message": "Bits réservés TCP non nuls: 2 (0x02)",
+      "timestamp": "2025-12-15T06:23:08.999197661"
+    }
+  ]
+}
